@@ -3,7 +3,7 @@
 
 A full-stack **document search engine** that lets users upload PDFs, index their contents, and retrieve the most relevant results using **Inverted Indexing**, **Boolean Query Processing**, **TF-IDF Ranking**, **Fuzzy Matching**, and **Snippet-based Retrieval**.
 
-This project is built to demonstrate strong **Data Structures & Algorithms**, **Information Retrieval**, and **Backend Engineering** concepts in a practical, portfolio-worthy system.
+This project is built to demonstrate strong **Data Structures & Algorithms**, **Information Retrieval**, and **Backend Engineering** concepts in a practical system.
 
 ---
 
